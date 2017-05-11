@@ -1,6 +1,4 @@
-# Lesson 1
-
-### Agenda
+**Agemda**
 * Set up GitHub repo, accounts, added people to the repo
 * Discussed the chat app
 * Explained and discussed GitHub, source control, branches, commits, etc.
