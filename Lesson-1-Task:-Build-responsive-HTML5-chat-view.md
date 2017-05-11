@@ -6,7 +6,7 @@
 * Message send (paper plane icon) on the bottom right
 
 
-**Tools and Technologies**
+**Tools and technologies:**
 * Responsive HTML5, CSS3
 * Notepad++
 
