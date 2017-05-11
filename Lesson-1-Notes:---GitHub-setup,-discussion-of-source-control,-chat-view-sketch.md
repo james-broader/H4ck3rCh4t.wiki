@@ -1,4 +1,4 @@
-**Agenda**
+**Topics Covered:**
 * Set up GitHub repo, accounts, added people to the repo
 * Discussed the chat app
 * Explained and discussed GitHub, source control, branches, commits, etc.
