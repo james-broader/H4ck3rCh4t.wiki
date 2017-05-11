@@ -3,7 +3,7 @@
 **Include on your page:**
 * Brand/nav bar up the top including logo, about link and username
 * Scrolling messages view
-*. Your messages on right, others on left
+  * Your messages on right, others on left
 * Message input box down the bottom left
 * Message send (paper plane icon) on the bottom right
 
