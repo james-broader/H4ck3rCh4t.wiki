@@ -1,4 +1,4 @@
-# Lesson 1 Task: Build a responsive HTML5 chat view
+# Lesson 1 Task: Build responsive HTML5 chat view
 
 **Include on your page:**
 * Brand/nav bar up the top including logo, about link and username
